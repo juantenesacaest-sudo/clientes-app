@@ -1,5 +1,26 @@
-<h1>{{ title }}</h1>
-<ul>
-  <li>Curso: {{ curso }}</li>
-  <li>Profesor: {{ profesor }}</li>
-</ul>
+<main class="contenedor">
+  <section class="tarjeta">
+    <header class="cabecera">
+      <span class="etiqueta">Práctica Angular</span>
+      <h1>{{ title }}</h1>
+      <p class="subtitulo">Datos del componente principal</p>
+    </header>
+
+    <div class="cuerpo">
+      <ul class="lista-datos">
+        <li>
+          <strong>Curso:</strong>
+          <span class="valor">{{ curso }}</span>
+        </li>
+        <li>
+          <strong>Profesor:</strong>
+          <span class="valor">{{ profesor }}</span>
+        </li>
+      </ul>
+    </div>
+
+    <footer class="pie">
+      Renderizado dinámico con interpolación en Angular
+    </footer>
+  </section>
+</main>
