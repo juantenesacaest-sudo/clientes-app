@@ -9,7 +9,20 @@
   "projects": {
     "clientes-app": {
       "projectType": "application",
-      "schematics": {},
+      "schematics": {
+        "@schematics/angular:component": {
+          "module": "app.module",
+          "standalone": false
+        },
+        "@schematics/angular:directive": {
+          "module": "app.module",
+          "standalone": false
+        },
+        "@schematics/angular:pipe": {
+          "module": "app.module",
+          "standalone": false
+        }
+      },
       "root": "",
       "sourceRoot": "src",
       "prefix": "app",

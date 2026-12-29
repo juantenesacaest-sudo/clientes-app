@@ -1,0 +1,38 @@
+<button type = "button" (click)="setHabilitar()" class= "btn btn-primary my-3">{{habilitar==true?'OCULTAR CONTENIDO DE LOS CURSOS':'MOSTRAR CONTENIDO DE LOS CURSOS'}}</button>
+
+<div class="card">
+    <div class="card-head">
+    <h3>CURSOS DISPONIBLES</h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item" *ngFor="let curso of listaCurso">{{curso}}</li>
+    </ul>
+</div>
+
+<div class ="card">
+  <div class= "card-head">
+    <h3>LISTADO DE CURSOS</h3>
+
+  </div>
+
+  <ul class = "list-group" *ngIf="habilitar==true">
+    <li class = "list-group-item"><h5>TypeScript</h5></li>
+    <ul class = "list-group">
+      <li class = "list-group-item" *ngFor="let temas of listatemasTS">{{temas}}</li>
+    </ul>
+
+    <li class = "list-group-item"><h5>JavaScript</h5></li>
+
+    <ul class = "list-group">
+      <li class = "list-group-item" *ngFor="let temas of listatemasJS">{{temas}}</li>
+    </ul>
+
+    <li class = "list-group-item"><h5>C#</h5></li>
+
+    <ul class = "list-group">
+      <li class = "list-group-item" *ngFor="let temas of listatemasC">{{temas}}</li>
+    </ul>
+
+  </ul>
+</div>
+

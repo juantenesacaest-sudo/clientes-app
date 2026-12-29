@@ -2,20 +2,10 @@
   display: block;
 }
 
-.project-footer {
-  display: flex;
-  justify-content: center;
+.footer {
+  position: relative;
+  bottom: 0;
+  left: 0;
   width: 100%;
-  max-width: 1170px;
-  min-height: 76px;
-  margin: 0 auto;
-  padding: 10px;
-  color: #fff;
-  background-color: #212529;
-  font-family: Georgia, 'Times New Roman', serif;
-  font-size: 14px;
-}
-
-.project-footer p {
-  margin: 0;
+  height: 60px;
 }

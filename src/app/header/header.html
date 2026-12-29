@@ -1,0 +1,82 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <a class="navbar-brand" href="#">StudIA</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav mr-auto">
+      <li class="nav-item active">
+        <a class="nav-link" href="#">Historial <span class="sr-only">(current)</span></a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">Pruebas</a>
+      </li>
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="navbarOpcionesIA" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          Opciones IA
+        </a>
+        <div class="dropdown-menu" aria-labelledby="navbarOpcionesIA">
+          <a class="dropdown-item" href="#">Gráficos de Progreso</a>
+          <a class="dropdown-item" href="#">Perfil del estudiante</a>
+          <div class="dropdown-divider"></div>
+          <a class="dropdown-item" href="#">Something else here</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
+      </li>
+    </ul>
+    <form class="form-inline my-2 my-lg-0">
+      <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
+      <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
+    </form>
+  </div>
+</nav>
+
+<header>
+  <h1>Curso de Angular :D</h1>
+
+  <!-- NUEVO: sección de chips -->
+  <div class="chip-list">
+    <span class="chip">Hola</span>
+
+    <span class="Hola">
+      <img
+        src="https://github.com/mdo.png"
+        class="chip-img"
+        width="30"
+        height="30"
+        alt=""
+      />
+      Como estas?
+    </span>
+
+    <span class="chip">
+      <span class="chip-icon" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+          <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/>
+        </svg>
+      </span>
+      BIenvenido al curso de Angular :D
+    </span>
+
+    @if (showDismissibleChip) {
+      <span class="chip">
+        Dismissible
+        <button
+          type="button"
+          class="chip-dismiss"
+          aria-label="Remove chip"
+          (click)="showDismissibleChip = false"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="4" x2="12" y2="12"/>
+            <line x1="12" y1="4" x2="4" y2="12"/>
+          </svg>
+        </button>
+      </span>
+    }
+  </div>
+  <!-- FIN: sección de chips -->
+</header>
