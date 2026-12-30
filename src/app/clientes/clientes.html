@@ -1,26 +1,26 @@
 <section class="card">
   <div class="card-body">
     <h4 class="card-title">LISTADO DE CLIENTES</h4>
-   <table class="table table-bordered table-striped">
-    <thead>
+
+    <table class="table table-bordered table-striped">
+      <thead>
         <tr>
-            <th>id</th>
-            <th>nombre</th>
-            <th>apellido</th>
-            <th>email</th>
-            <th>Fecha</th>
+          <th>Cédula</th>
+          <th>Edad</th>
+          <th>Nombre</th>
+          <th>Apellido</th>
+          <th>Email</th>
         </tr>
-    </thead>
-    <tbody>
-        <tr *ngFor="let cliente of clientes">
-            <td>{{cliente.id}}</td>
-            <td>{{cliente.nombre}}</td>
-            <td>{{cliente.apellido}}</td>
-            <td>{{cliente.email}}</td>
-            <td>{{cliente.createAt | date:'dd/MM/yyyy'}}</td>
+      </thead>
+      <tbody>
+        <tr *ngFor="let cliente of clientes()">
+          <td>{{ cliente.cedula }}</td>
+          <td>{{ cliente.edad }}</td>
+          <td>{{ cliente.nombre }}</td>
+          <td>{{ cliente.apellido }}</td>
+          <td>{{ cliente.email }}</td>
         </tr>
-    </tbody>
-   </table>
-    <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+      </tbody>
+    </table>
   </div>
 </section>

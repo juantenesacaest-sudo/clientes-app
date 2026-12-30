@@ -1,7 +1,7 @@
 export class Cliente {
-  id!: number;
+  cedula!: string;
+  edad!: number;
   nombre!: string;
   apellido!: string;
-  createAt!: string;
   email!: string;
 }

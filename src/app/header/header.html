@@ -6,11 +6,15 @@
 
   <div class="collapse navbar-collapse" id="navbarSupportedContent">
     <ul class="navbar-nav mr-auto">
-      <li class="nav-item active">
-        <a class="nav-link" href="#">Historial <span class="sr-only">(current)</span></a>
+      
+      <li class="nav-item">
+        <a class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Inicio</a>
       </li>
       <li class="nav-item">
-        <a class="nav-link" href="#">Pruebas</a>
+        <a class="nav-link" routerLink="/directiva" routerLinkActive="active">Directivas</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" routerLink="/cliente" routerLinkActive="active">Clientes</a>
       </li>
       <li class="nav-item dropdown">
         <a class="nav-link dropdown-toggle" href="#" id="navbarOpcionesIA" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">

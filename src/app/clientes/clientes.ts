@@ -1,4 +1,5 @@
-import { Component, OnInit } from '@angular/core';
+import { isPlatformBrowser } from '@angular/common';
+import { Component, Inject, OnInit, PLATFORM_ID, signal } from '@angular/core';
 import { Cliente } from './cliente';
 import { ClienteService } from './cliente.service';
 
@@ -9,11 +10,23 @@ import { ClienteService } from './cliente.service';
 })
 export class Clientes implements OnInit {
 
-  clientes: Cliente[] = [];
+  clientes = signal<Cliente[]>([]);
 
-  constructor(private clienteService: ClienteService) {}
+  constructor(
+    private clienteService: ClienteService,
+    @Inject(PLATFORM_ID) private platformId: object,
+  ) {}
 
   ngOnInit(): void {
-    this.clientes = this.clienteService.getClientes();
+    if (isPlatformBrowser(this.platformId)) {
+      this.cargarClientes();
+    }
+  }
+
+  cargarClientes(): void {
+    this.clienteService.getClientes().subscribe({
+      next: clientes => this.clientes.set(clientes),
+      error: (error: unknown) => console.error('Error al cargar clientes desde Spring:', error),
+    });
   }
 }
